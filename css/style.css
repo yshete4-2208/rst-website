@@ -798,6 +798,52 @@ footer {
     margin: 0;
 }
 
+/* ===== Legal pages and footer links ===== */
+.legal {
+    max-width: 820px;
+}
+
+.legal h2 {
+    color: var(--primary);
+    font-size: 1.35rem;
+    margin: 2rem 0 0.75rem;
+}
+
+.legal p,
+.legal li {
+    margin-bottom: 0.75rem;
+}
+
+.legal ul {
+    margin: 0 0 1rem 1.5rem;
+}
+
+.legal-links {
+    margin: 0.5rem 0;
+}
+
+.legal-links a {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+.consent {
+    display: flex;
+    gap: 0.6rem;
+    align-items: flex-start;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+.consent input {
+    margin-top: 0.35rem;
+}
+
+.consent a {
+    color: var(--primary);
+    text-decoration: underline;
+}
+
 /* ===== Social buttons ===== */
 .social-buttons {
     display: flex;
