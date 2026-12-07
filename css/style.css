@@ -844,6 +844,209 @@ footer {
     text-decoration: underline;
 }
 
+/* ===== Welcome popup ===== */
+.welcome-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 30, 45, 0.55);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    z-index: 2000;
+}
+
+.welcome-overlay.open { display: flex; }
+
+.welcome-dialog {
+    background: var(--white);
+    color: var(--text);
+    max-width: 460px;
+    width: 100%;
+    border-radius: 8px;
+    padding: 2rem 1.75rem;
+    position: relative;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    border-top: 4px solid var(--secondary);
+}
+
+.welcome-dialog h2 {
+    color: var(--primary);
+    font-size: 1.6rem;
+    margin-bottom: 0.5rem;
+}
+
+.welcome-dialog p { margin-bottom: 1.25rem; }
+
+.welcome-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+.welcome-link {
+    color: var(--primary);
+    font-weight: 600;
+    text-decoration: underline;
+}
+
+.welcome-close {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.75rem;
+    background: none;
+    border: none;
+    font-size: 1.75rem;
+    line-height: 1;
+    color: var(--text);
+    cursor: pointer;
+}
+
+/* ===== Site assistant (chat) ===== */
+.chat-toggle {
+    position: fixed;
+    bottom: 1.25rem;
+    right: 1.25rem;
+    background: var(--primary);
+    color: var(--white);
+    border: none;
+    border-radius: 999px;
+    padding: 0.75rem 1.1rem;
+    font-family: inherit;
+    font-size: 0.98rem;
+    cursor: pointer;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+    z-index: 1500;
+}
+
+.chat-toggle:hover { background: #162c42; }
+
+.chat-panel {
+    position: fixed;
+    bottom: 5rem;
+    right: 1.25rem;
+    width: 340px;
+    max-width: calc(100vw - 2rem);
+    height: 460px;
+    max-height: calc(100vh - 7rem);
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    display: none;
+    flex-direction: column;
+    overflow: hidden;
+    z-index: 1500;
+}
+
+.chat-panel.open { display: flex; }
+
+.chat-head {
+    background: var(--primary);
+    color: var(--white);
+    padding: 0.75rem 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 600;
+}
+
+.chat-close {
+    background: none;
+    border: none;
+    color: var(--white);
+    font-size: 1.5rem;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.chat-log {
+    flex: 1;
+    overflow-y: auto;
+    padding: 0.9rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    background: var(--light);
+}
+
+.chat-msg {
+    max-width: 85%;
+    padding: 0.55rem 0.8rem;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    line-height: 1.45;
+}
+
+.chat-msg.bot {
+    background: var(--white);
+    border: 1px solid var(--border);
+    align-self: flex-start;
+}
+
+.chat-msg.user {
+    background: var(--primary);
+    color: var(--white);
+    align-self: flex-end;
+}
+
+.chat-quick {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    padding: 0.5rem 0.9rem 0;
+    background: var(--light);
+}
+
+.chat-chip {
+    border: 1px solid var(--primary);
+    color: var(--primary);
+    border-radius: 999px;
+    padding: 0.3rem 0.75rem;
+    font-size: 0.85rem;
+    text-decoration: none;
+}
+
+.chat-chip:hover { background: var(--primary); color: var(--white); }
+
+.chat-form {
+    display: flex;
+    gap: 0.5rem;
+    padding: 0.75rem;
+    border-top: 1px solid var(--border);
+}
+
+.chat-form input {
+    flex: 1;
+    min-width: 0;
+    padding: 0.6rem 0.75rem;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 0.95rem;
+}
+
+.chat-send { padding: 0.6rem 1rem; }
+
+.chat-note {
+    font-size: 0.75rem;
+    color: var(--text);
+    text-align: center;
+    padding: 0 0.75rem 0.6rem;
+    margin: 0;
+}
+
+@media (max-width: 480px) {
+    .chat-panel {
+        right: 0.5rem;
+        left: 0.5rem;
+        width: auto;
+        bottom: 4.5rem;
+    }
+    .chat-toggle { right: 0.75rem; bottom: 0.75rem; }
+}
+
 /* ===== Social buttons ===== */
 .social-buttons {
     display: flex;
